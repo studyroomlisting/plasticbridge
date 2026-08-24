@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /auth/
+Disallow: /dashboard
+Disallow: /profile
+Disallow: /shortlist
+Sitemap: https://plasticbridge.co.uk/sitemap.xml

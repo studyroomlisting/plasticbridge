@@ -1,0 +1,18 @@
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --green:#1B4332;--green2:#2D6A4F;--accent:#D4A843;
+  --bg:#F4F7F4;--border:#E2EAE2;
+  --text:#1A1A1A;--text2:#3A4A3A;--text3:#888
+}
+html,body{font-family:'DM Sans',sans-serif;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased}
+a{text-decoration:none;color:inherit}
+/* Do NOT reset border on button globally — components set their own borders */
+button{font-family:inherit;cursor:pointer}
+input,textarea,select{font-family:inherit}
+/* Scrollbar — subtle */
+::-webkit-scrollbar{width:6px;height:6px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:#D0DEDA;border-radius:10px}
+::-webkit-scrollbar-thumb:hover{background:#9FCCB2}
+/* Focus ring — accessibility */
+:focus-visible{outline:2px solid var(--green);outline-offset:2px}
